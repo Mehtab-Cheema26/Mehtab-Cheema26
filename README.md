@@ -11,8 +11,6 @@ Hi there! I'm Mehtab, a passionate computer science student at the University of
 
 I enjoy diving deep into foundational concepts, especially when it comes to algorithms, linear algebra, and assembly. I’m always up for a good problem-solving session, whether it’s optimizing a machine learning model or fine-tuning code for a project like **Othello** or an **AI Paint Program**.
 
-**Note: I have various projects that are private due to Academic Integrity reasons. Please reach out if you'd like to know more about them.**
-
 ---
 
 ## 📫 How to Reach Me
