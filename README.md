@@ -7,9 +7,11 @@
 
 ## About Me
 
-Hi there! I'm Mehtab, a passionate computer science student at the University of Toronto. My focus lies in building innovative projects, solving complex problems, and constantly seeking new challenges to improve my skills. I aim to leverage my expertise in technology to create impactful solutions and grow as a student and an innovator.
+Hi, I’m Mehtab, a Computer Science student at the University of Toronto interested in machine learning and software engineering.
 
-I enjoy diving deep into foundational concepts, especially when it comes to algorithms, linear algebra, and assembly. I’m always up for a good problem-solving session, whether it’s optimizing a machine learning model or fine-tuning code for a project like **Othello** or an **AI Paint Program**.
+I enjoy building ML systems, data pipelines, backend services, and real-time applications. My recent work spans astronomy image analysis, developer tools, and production-focused automation.
+
+Currently at RBC and incoming at Shopify.
 
 ---
 
