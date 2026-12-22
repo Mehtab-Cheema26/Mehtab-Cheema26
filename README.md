@@ -1,7 +1,7 @@
 # Mehtab Singh Cheema
 
 University of Toronto · Ontario, Canada  
-[Email](mailto:mehtabcheema26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cheemamehtab) · [Google Scholar](YOUR_GOOGLE_SCHOLAR_URL)
+[Email](mailto:mehtabcheema26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cheemamehtab) · [Google Scholar](https://scholar.google.ca/citations?user=qwJnoh4AAAAJ&hl=en)
 
 I build ML systems, perception pipelines, and backend/systems software. Previously, I worked on distributed RL training for recommendations at Shopify, anomaly detection and monitoring at RBC, full-stack simulation at Rotman, and astronomical ML research at U of T's Data Sciences Institute.
 
