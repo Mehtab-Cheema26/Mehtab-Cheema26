@@ -7,12 +7,37 @@ I build ML systems, perception pipelines, and backend/systems software. Previous
 
 ### Demos
 
-| CopyCadder · Physical robot handwriting | Mobile robotics · LiDAR wall following |
-| :---: | :---: |
-| [<img src="assets/copycadder-demo.gif" width="400" alt="Franka robot converting typed text into handwriting on paper">](https://github.com/Mehtab-Cheema26/CopyCadder) | [<img src="assets/wall-following-demo.gif" width="400" alt="Husky robot following walls and navigating a corridor in Gazebo">](https://github.com/Mehtab-Cheema26/Mobile-Robotics-Showcase#wall-following) |
-| [Project repo](https://github.com/Mehtab-Cheema26/CopyCadder) · [Full video](https://www.youtube.com/shorts/B7mohUzTktA) | [Project repo](https://github.com/Mehtab-Cheema26/Mobile-Robotics-Showcase) · [Full video](https://youtu.be/NEdtU0rBxX0) |
-
-| Emphatic AI Coach · Clarifying agent | Unix shell · Multi-client TCP chat |
-| :---: | :---: |
-| [<img src="assets/emphatic-ai-demo.gif" width="400" alt="Emphatic AI Coach classifying queries and asking clarifying questions">](https://github.com/Mehtab-Cheema26/AI-Clarifying-Agent) | [<img src="assets/unix-shell-demo.gif" width="400" alt="Custom Unix shell running pipes and TCP chat across terminals">](https://github.com/Mehtab-Cheema26/Unix-like-Shell) |
-| [Project repo](https://github.com/Mehtab-Cheema26/AI-Clarifying-Agent) | [Project repo](https://github.com/Mehtab-Cheema26/Unix-like-Shell) |
+<table>
+  <tr>
+    <td width="50%" align="center">CopyCadder · Physical robot handwriting</td>
+    <td width="50%" align="center">Mobile robotics · LiDAR wall following</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/Mehtab-Cheema26/CopyCadder"><img src="assets/copycadder-demo.gif" width="100%" alt="Franka robot converting typed text into handwriting on paper"></a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/Mehtab-Cheema26/Mobile-Robotics-Showcase#wall-following"><img src="assets/wall-following-demo.gif" width="100%" alt="Husky robot following walls and navigating a corridor in Gazebo"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/Mehtab-Cheema26/CopyCadder">Project repo</a> · <a href="https://www.youtube.com/shorts/B7mohUzTktA">Full video</a></td>
+    <td width="50%" align="center"><a href="https://github.com/Mehtab-Cheema26/Mobile-Robotics-Showcase">Project repo</a> · <a href="https://youtu.be/NEdtU0rBxX0">Full video</a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">Emphatic AI Coach · Clarifying agent</td>
+    <td width="50%" align="center">Unix shell · Multi-client TCP chat</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/Mehtab-Cheema26/AI-Clarifying-Agent"><img src="assets/emphatic-ai-demo.gif" width="100%" alt="Emphatic AI Coach classifying queries and asking clarifying questions"></a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/Mehtab-Cheema26/Unix-like-Shell"><img src="assets/unix-shell-demo.gif" width="100%" alt="Custom Unix shell running pipes and TCP chat across terminals"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/Mehtab-Cheema26/AI-Clarifying-Agent">Project repo</a> · <a href="https://youtu.be/j8gUzAow5j8">Full video</a></td>
+    <td width="50%" align="center"><a href="https://github.com/Mehtab-Cheema26/Unix-like-Shell">Project repo</a> · <a href="https://youtu.be/4UC3ax-Ah3Q">Full video</a></td>
+  </tr>
+</table>
